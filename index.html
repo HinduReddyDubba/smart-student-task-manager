@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- AUTH SECTION -->
+  <div id="auth-section">
+    <h2>Login / Signup</h2>
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="signup()">Sign Up</button>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- APP SECTION -->
+  <div id="app-section" style="display:none;">
+    <div class="app-container">
+
+      <h1>My Tasks</h1>
+      <div class="progress-container">
+  <div id="progress-text">0 / 0 Completed</div>
+  <div class="progress-bar">
+    <div id="progress-fill">
+      <button id="logoutBtn" onclick="logout()">Logout</button>
+
+    </div>
+  </div>
+</div>
+
+
+      <input type="text" id="taskInput" placeholder="Enter task">
+
+      <select id="priority">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+
+      <input type="datetime-local" id="reminderTime">
+
+      <button id="addBtn">Add Task</button>
+      <button id="darkModeToggle">🌙 Dark Mode</button>
+      <!-- <button onclick="logout()">Logout</button> -->
+      <button onclick="logout()" id="logoutBtn">Logout</button>
+
+
+      <ul id="taskList"></ul>
+
+    </div>
+  </div>
+
+ 
+  <script type="module" src="./firebase.js"></script>
+  <script type="module" src="./auth.js"></script>
+  <script type="module" src="./script.js"></script>
+
+</body>
+</html>
